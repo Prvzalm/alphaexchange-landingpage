@@ -1,4 +1,3 @@
-import React from "react";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import SecuritySection from "./components/SecuritySection";
@@ -9,6 +8,7 @@ import HowItWorksSection from "./components/HowItWorksSection";
 import Testimonials from "./components/Testimonials";
 import NewsSection from "./components/NewsSection";
 import Footer from "./components/Footer";
+import TryCryptoWalletSection from "./components/TryCryptoWalletSection";
 
 function App() {
   return (
@@ -20,6 +20,7 @@ function App() {
       <VaultSection />
       <SupportSection />
       <HowItWorksSection />
+      <TryCryptoWalletSection />
       <Testimonials />
       <NewsSection />
       <Footer />
